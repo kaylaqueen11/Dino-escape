@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Dinosaur Escape - 2 Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game">
+    <header>
+      <div><strong>DINOSAUR ESCAPE</strong><small>Two-player survival</small></div>
+      <div id="status">Get ready!</div>
+    </header>
+    <section id="arena">
+      <canvas id="screen" aria-label="Two player dinosaur escape game"></canvas>
+      <div id="countdown" class="overlay">3</div>
+      <div id="gameOver" class="overlay hidden">
+        <h1>Game Over</h1>
+        <p id="result"></p>
+        <button id="restart">Play again</button>
+      </div>
+    </section>
+    <section class="scores">
+      <div class="score p1"><b>PLAYER 1</b><span id="score1">0</span><small>Left side</small></div>
+      <div class="score p2"><b>PLAYER 2</b><span id="score2">0</span><small>Right side</small></div>
+    </section>
+    <section class="controls">
+      <div class="playerControls">
+        <h2>Player 1</h2>
+        <div class="pad">
+          <button data-player="1" data-action="left">◀</button>
+          <button data-player="1" data-action="jump">JUMP</button>
+          <button data-player="1" data-action="right">▶</button>
+        </div>
+        <button class="slide" data-player="1" data-action="slide">SLIDE</button>
+        <small>Keyboard: A / D, W to jump, S to slide</small>
+      </div>
+      <div class="playerControls">
+        <h2>Player 2</h2>
+        <div class="pad">
+          <button data-player="2" data-action="left">◀</button>
+          <button data-player="2" data-action="jump">JUMP</button>
+          <button data-player="2" data-action="right">▶</button>
+        </div>
+        <button class="slide" data-player="2" data-action="slide">SLIDE</button>
+        <small>Keyboard: ← / →, ↑ to jump, ↓ to slide</small>
+      </div>
+    </section>
+    <p class="help">Dodge trees, rocks and logs. The dinosaur gets faster the longer you survive. Each player has their own lane and score!</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
